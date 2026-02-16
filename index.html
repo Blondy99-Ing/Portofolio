@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="fr" class="light-mode">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BIKA SAM Patrick Blondy - Ingénieur Logiciel</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div id="photoModal" class="modal">
+        <span class="modal-close">&times;</span>
+        <div class="modal-content">
+            <img id="modalImage" src="" alt="Photo de profil agrandie">
+        </div>
+    </div>
+
+    <header>
+        <div class="navbar-logo font-orbitron">Portfolio</div>
+        
+        <nav>
+            <a href="#accueil">Accueil</a>
+            <a href="#realisations">Réalisations Phares</a>
+            <a href="#experiences">Expérience</a>
+            <a href="#competences">Compétences</a>
+            <a href="#formations">Formations</a>
+            <a href="#interets">Centres d'Intérêt</a>
+            <a href="#perspectives">Perspectives</a>
+        </nav>
+        
+        <button id="theme-toggle" title="Mode Sombre/Clair">
+            <i class="fas fa-moon"></i>
+        </button>
+    </header>
+
+    <main>
+        
+        <section id="accueil">
+            <div class="profile-info">
+                <h3 class="text-secondary">Bonjour, je suis</h3>
+                <h1 class="font-orbitron text-primary">Patrick Blondy BIKA SAM</h1>
+                <h2 class="text-secondary">Ingénieur Logiciel Full Stack & Expert Backend (Python/Django)</h2>
+                <p class="description">Développeur Backend orienté Python/Django et API REST, spécialisé dans la conception d'écosystèmes SaaS connectés (IoT + Paiements). Expérimenté dans l'automatisation financière, le monitoring temps réel via WebSockets, et l'intégration d'APIs mobiles. Conçoit, améliore et refactorise des backends destinés à des applications mobiles et web distribuées. </p>
+                
+                <ul class="contact-list">
+                    <li><i class="fas fa-phone"></i> 696098576</li>
+                    <li><i class="fas fa-envelope"></i> patrickblondybikasam@gmail.com</li>
+                    <li><i class="fab fa-linkedin"></i> <a href="https://www.linkedin.com/in/patrick-blondy-bika-sam-950146333/">LinkedIn</a></li>
+                    <li><i class="fas fa-map-marker-alt"></i> Douala, Cameroun</li>
+                </ul>
+                <a href="CV ing BIKA SAM Patrick IT Proxym django.pdf" class="btn btn-primary"><i class="fas fa-download"></i> Télécharger CV (PDF)</a>
+            </div>
+
+            <div class="profile-photo-container">
+                <img id="profilePhoto" src="images/profil.png" alt="Photo de BIKA SAM Patrick" class="profile-photo">
+            </div>
+        </section>
+        
+        <hr>
+
+        <section id="realisations">
+            <div class="section-title">
+                <h2 class="font-orbitron">Réalisations Phares</h2>
+            </div>
+
+            <div class="project-card-full card">
+                <div class="project-details">
+                    <span class="text-secondary">Backend Python/Django & API REST</span>
+                    <h4 class="font-orbitron">Plateforme SaaS IoT & Électromobilité (PROXYM)</h4>
+                    <p>Conception et développement d'une plateforme SaaS pour la gestion de l'électromobilité (motos électriques, batteries) et la supervision temps réel.</p>
+                    
+                    <ul class="key-features">
+                        <li>**Wallet & Fintech :** Intégration API Maviance (MTN/Orange Money) pour le paiement automatisé (swap, lease) et reversement des bonus Yango.</li>
+                        <li>**WebSockets & IoT :** Supervision temps réel de 40 motos et 150 batteries (géolocalisation, alertes BMS).</li>
+                        <li>**Déploiement :** CI/CD avec Docker + Nginx (-40% temps de déploiement).</li>
+                    </ul>
+                </div>
+                <div class="project-gallery-wrapper" data-project-id="projet-proxym">
+                    <div class="main-image-viewer">
+                        <img id="mainImage-projet-proxym" class="main-image" src="images/dashboard intra.PNG" alt="Image principale du projet PROXYM">
+                        <div class="carousel-nav">
+                            <button class="prev-btn" data-target="projet-proxym"><i class="fas fa-chevron-left"></i></button>
+                            <button class="next-btn" data-target="projet-proxym"><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                    </div>
+                    <div class="thumbnail-gallery" id="thumbnails-projet-proxym">
+                        <img src="images/dashboard intra.PNG" alt="Vignette 1" data-full-src="images/dashboard intra.PNG">
+                        <img src="images/page de gestion des alerts.PNG" alt="Vignette 2" data-full-src="images/page de gestion des alerts.PNG">
+                        <img src="images/Tableau de Swap.PNG" alt="Vignette 3" data-full-src="images/Tableau de Swap.PNG">
+                        <img src="images/Tableau des contrat lease.PNG" alt="Vignette 4" data-full-src="images/Tableau des contrat lease.PNG">
+                        <img src="images/dashboard swap web.PNG" alt="Vignette 5" data-full-src="images/dashboard swap web.PNG">
+                        <img src="images/login dark.PNG" alt="Vignette 6" data-full-src="images/login dark.PNG">
+                        <img src="images/login light.PNG" alt="Vignette 7" data-full-src="images/login light.PNG">
+                    </div>
+                </div>
+                </div>
+
+            <div class="project-card-full card" style="margin-top: 40px;">
+                <div class="project-details">
+                    <span class="text-secondary">Stagiaire Développeur Backend</span>
+                    <h4 class="font-orbitron">Module ERP Hôtelier (BNR COMPANY)</h4>
+                    <p>Développement d'un module ERP avec API Django/DRF pour le contrôle d'accès en hôtellerie, intégrant des composants IoT.</p>
+                    
+                    <ul class="key-features">
+                        <li>**IoT Control :** Intégration IoT via ESP8266 pour le contrôle de portes.</li>
+                        <li>**API & Architecture :** Refonte des schémas de base de données et conception API Django/DRF.</li>
+                    </ul>
+                </div>
+                <div class="project-gallery-wrapper">
+                     <figure>
+                        <img class="main-image" src="https://via.placeholder.com/600x350/1f2937/FFFFFF?text=Module+ERP+BNR" alt="Module ERP BNR">
+                        <figcaption style="margin-top: 10px; font-style: italic; color: var(--color-secondary-text);">Illustration de l'interface du module.</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+        
+        <hr>
+
+        <section id="experiences">
+            <div class="section-title">
+                <h2 class="font-orbitron">Expériences Professionnelles</h2>
+            </div>
+            
+            <div class="experience-card card">
+                <div class="experience-details">
+                    <h4 class="font-orbitron text-primary">Développeur Backend PROXYM MOBILITY GROUP</h4>
+                    <p class="text-secondary">Oct. 2024 - Présent | Douala, Cameroun</p>
+                    <p>**Résumé :** Responsable de l'architecture logicielle de la plateforme SaaS IoT/Fintech (électromobilité).</p>
+                    <h5 class="missions-title">Missions principales :</h5>
+                    <ul class="missions-list">
+                        <li>Conception, développement et maintenance des API Django/DRF pour les applications mobiles et web (gestion des motos, batteries, utilisateurs).</li>
+                        <li>Mise en place et optimisation du système de paiement automatisé via l'API Maviance (MTN/Orange Money, reversements Yango).</li>
+                        <li>Intégration de WebSockets pour le monitoring en temps réel des données IoT (GPS, BMS).</li>
+                        <li>Gestion du déploiement continu (CI/CD) et de l'infrastructure Docker/Nginx sur VPS.</li>
+                        <li>Encadrement technique et mise en place des standards de qualité (tests Pytest, revue de code, sécurité JWT).</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="experience-card card" style="margin-top: 20px;">
+                <div class="experience-details">
+                    <h4 class="font-orbitron text-primary">Stagiaire Développeur BNR COMPANY</h4>
+                    <p class="text-secondary">Fév. 2024 - Sept. 2024 | Douala, Cameroun</p>
+                    <p>**Résumé :** Développement d'un module ERP hôtelier avec API Django/DRF pour le contrôle d'accès IoT.</p>
+                    <h5 class="missions-title">Missions principales :</h5>
+                    <ul class="missions-list">
+                        <li>Développement du module ERP pour la gestion hôtelière (réservations, stocks, accès).</li>
+                        <li>Conception de l'API Django/DRF pour l'intégration IoT via ESP8266 (contrôle des serrures de portes).</li>
+                        <li>Modélisation et refonte de la base de données pour une performance et une sécurité optimales.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        
+        <hr>
+
+        <section id="competences">
+            <div class="section-title">
+                <h2 class="font-orbitron">Compétences Techniques</h2>
+            </div>
+            
+            <div class="skills-grid">
+                <div class="skill-card-item card"><i class="fas fa-code"></i><span>Backend: Python (Django), API REST, WebSockets, Celery</span></div>
+                <div class="skill-card-item card"><i class="fas fa-cogs"></i><span>DevOps: Docker, GitHub Actions CI/CD, Nginx</span></div>
+                <div class="skill-card-item card"><i class="fas fa-microchip"></i><span>IoT & Temps réel: BMS, GPS, ESP8266, Monitoring</span></div>
+                <div class="skill-card-item card"><i class="fas fa-database"></i><span>Bases de données: MySQL, PostgreSQL, SQLite</span></div>
+                <div class="skill-card-item card"><i class="fas fa-credit-card"></i><span>Fintech: API Maviance (Mobile Money), Yango API</span></div>
+                <div class="skill-card-item card"><i class="fas fa-vial"></i><span>Qualité & Méthodes: Pytest, Agile/Scrum, JWT Auth</span></div>
+            </div>
+        </section>
+        
+        <hr>
+
+        <section id="formations">
+            <div class="section-title">
+                <h2 class="font-orbitron">Formations</h2>
+            </div>
+            
+            <div class="card">
+                <h4 class="text-primary font-orbitron">Ingénieur en Génie Informatique</h4>
+                <p>École Nationale Supérieure Polytechnique de Douala (ENSPD) | Mention Très Bien.</p>
+                <hr style="margin: 10px 0; border-color: var(--color-border-subtle);">
+                <h4 class="text-primary font-orbitron">Licence Technologique</h4>
+                <p>École Nationale Supérieure Polytechnique de Douala (ENSPD).</p>
+            </div>
+        </section>
+        
+        <hr>
+
+        <section id="interets">
+            <div class="section-title">
+                <h2 class="font-orbitron">Centres d'Intérêt</h2>
+            </div>
+            
+            <div class="card">
+                <h4 class="text-primary font-orbitron"><i class="fas fa-robot"></i> Data Science & Intelligence Artificielle</h4>
+                <p class="text-secondary">Veille technologique et autoformation pour appliquer l'analyse de données et le Machine Learning à l'optimisation des systèmes distribués.</p>
+                
+                <h4 class="text-primary font-orbitron" style="margin-top: 20px;"><i class="fas fa-book"></i> Architecture Logicielle</h4>
+                <p class="text-secondary">Passionné par les Design Patterns, l'architecture microservices et les systèmes à haute disponibilité.</p>
+            </div>
+        </section>
+        
+        <hr>
+
+        <section id="perspectives">
+            <div class="section-title">
+                <h2 class="font-orbitron">Perspectives d'Évolution</h2>
+            </div>
+            
+            <div class="card">
+                <p>Mon objectif à court terme est de consolider mon expertise en **Backend Django/Python** sur des projets à fort impact, notamment dans les domaines **IoT et Fintech**, tout en intégrant des pratiques DevOps avancées.</p>
+                <p style="margin-top: 15px;">À long terme, je vise à évoluer vers des rôles d'**Architecte Logiciel** ou de **Tech Lead**, en utilisant mes connaissances en Data Science pour concevoir des solutions prédictives et optimisées.</p>
+            </div>
+        </section>
+        
+    </main>
+    
+    <footer>
+        <div style="text-align: center; padding: 20px; color: var(--color-secondary-text);">
+            <p>&copy; 2025 BIKA SAM Patrick Blondy. Design Élégant (Orbitron / Orange).</p>
+        </div>
+    </footer>
+    
+    <script>
+        const html = document.documentElement;
+        const themeToggle = document.getElementById('theme-toggle');
+        const profilePhoto = document.getElementById('profilePhoto');
+        const photoModal = document.getElementById('photoModal');
+        const modalImage = document.getElementById('modalImage');
+        const modalClose = document.querySelector('.modal-close');
+        
+        // --- 1. Gestion du Mode Sombre/Clair ---
+        const savedTheme = localStorage.getItem('theme') || 'light-mode';
+        html.className = savedTheme;
+        themeToggle.querySelector('i').className = savedTheme === 'dark-mode' ? 'fas fa-sun' : 'fas fa-moon';
+
+        themeToggle.addEventListener('click', () => {
+            const currentMode = html.className;
+            if (currentMode === 'light-mode') {
+                html.className = 'dark-mode';
+                themeToggle.querySelector('i').className = 'fas fa-sun';
+                localStorage.setItem('theme', 'dark-mode');
+            } else {
+                html.className = 'light-mode';
+                themeToggle.querySelector('i').className = 'fas fa-moon';
+                localStorage.setItem('theme', 'light-mode');
+            }
+        });
+
+        // --- 2. Gestion de la Photo Modale (Correction de la persistance de l'image) ---
+        // Fonction pour fermer la modale et effacer la source de l'image (requis)
+        const closePhotoModal = () => {
+            photoModal.style.display = 'none';
+            modalImage.src = ''; 
+        };
+        
+        profilePhoto.addEventListener('click', () => {
+            photoModal.style.display = 'block';
+            modalImage.src = profilePhoto.src;
+        });
+
+        modalClose.addEventListener('click', () => {
+            closePhotoModal();
+        });
+
+        window.addEventListener('click', (event) => {
+            if (event.target === photoModal) {
+                closePhotoModal();
+            }
+        });
+
+
+        // --- 3. Gestion de la Galerie de Projet (Carousel) ---
+        const projectID = 'projet-proxym';
+        const mainImage = document.getElementById(`mainImage-${projectID}`);
+        const thumbnailsContainer = document.getElementById(`thumbnails-${projectID}`);
+        const prevButton = document.querySelector(`.prev-btn[data-target="${projectID}"]`);
+        const nextButton = document.querySelector(`.next-btn[data-target="${projectID}"]`);
+        const thumbnails = Array.from(thumbnailsContainer.querySelectorAll('img'));
+        let currentIndex = 0;
+
+        if (thumbnails.length > 0) {
+            // Initialisation : Sélectionner la première image
+            mainImage.src = thumbnails[0].dataset.fullSrc;
+            thumbnails[0].classList.add('active-thumb');
+            
+            const updateImage = (index) => {
+                currentIndex = (index + thumbnails.length) % thumbnails.length;
+                
+                // Mettre à jour l'image principale (utilise data-full-src)
+                mainImage.src = thumbnails[currentIndex].dataset.fullSrc; 
+
+                // Mettre à jour la vignette active
+                thumbnails.forEach((thumb, i) => {
+                    thumb.classList.toggle('active-thumb', i === currentIndex);
+                });
+                
+                // Faire défiler les vignettes si nécessaire
+                thumbnails[currentIndex].scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'nearest',
+                    inline: 'center'
+                });
+            };
+
+            // Événement au clic sur les vignettes
+            thumbnails.forEach((thumb, index) => {
+                thumb.addEventListener('click', () => {
+                    updateImage(index);
+                });
+            });
+
+            // Événement au clic sur les boutons Précédent/Suivant
+            nextButton.addEventListener('click', () => {
+                updateImage(currentIndex + 1);
+            });
+
+            prevButton.addEventListener('click', () => {
+                updateImage(currentIndex - 1);
+            });
+            
+        }
+    </script>
+</body>
+</html>
