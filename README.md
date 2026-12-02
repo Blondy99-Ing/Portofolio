@@ -1,36 +1,31 @@
-# Portfolio — Ingénierie logicielle
+# Mon portfolio
 
-Ce dépôt héberge le site de présentation professionnelle de **BIKA SAM Patrick Blondy**, ingénieur logiciel basé à Douala, Cameroun.
+Bonjour, je suis **Patrick Blondy BIKA SAM**, ingénieur logiciel à Douala.
 
-## Profil technique
+J'ai créé ce portfolio pour montrer ce que je fais au-delà d'une liste de technologies sur un CV. Ce qui m'intéresse, c'est de partir d'un problème concret et de construire un outil qui peut réellement aider les personnes qui l'utilisent.
 
-Développement backend et full-stack, conception d'API REST, applications métier, intégration de services, PostgreSQL, Django, Laravel, NestJS/TypeScript et interfaces web.
+Je travaille sur des applications web, des API et des solutions métier, principalement avec **Django, Laravel, NestJS, Next.js et PostgreSQL**.
 
-## Réalisations à découvrir
+## Les projets que j'ai choisi de présenter
 
-### EduPlan — planification académique SaaS
+### [EduPlan — Planifier les cours autrement](projects/eduplan.md)
 
-Projet de développement comprenant une API Django, un solveur de planification sous contraintes OR-Tools CP-SAT, des composants PostgreSQL multi-tenant et une interface Next.js. **Le projet reste en développement ; le code est réparti sur plusieurs branches.**
+Préparer les emplois du temps d'un établissement implique beaucoup de contraintes : enseignants disponibles, salles, groupes, horaires et heures de cours à répartir.
 
-- [Étude de cas publique EduPlan](projects/eduplan.md) — accessible sans compte invité
-- Le [dépôt source EduPlan](https://github.com/Blondy99-Ing/Marie-Abertt) est **privé** : il n'est consultable que par les personnes autorisées.
+Avec EduPlan, je cherche à rendre cette organisation plus simple. Je développe une plateforme permettant de configurer les établissements, de préparer les plannings et de générer des propositions automatiquement avec un solveur de contraintes. Le projet utilise notamment Django, Next.js, PostgreSQL et OR-Tools.
 
-### FLEETRA — plateforme de gestion de flotte
+Il est encore en cours de développement. Certains écrans et certaines intégrations restent à finaliser. J'explique dans l'étude de cas ce qui fonctionne déjà et ce qui reste à construire.
 
-Expérience professionnelle sur une plateforme de suivi GPS, gestion de flotte, autorisations et intégrations métier. **Le dépôt source appartient à une organisation professionnelle et n'est pas présenté comme un projet open source personnel.** Les contributions individuelles et toute démonstration doivent respecter les droits de l'organisation.
+### [FLEETRA — Mon expérience sur une plateforme de gestion de flotte](projects/fleetra.md)
 
-- [Étude de cas publique FLEETRA](projects/fleetra.md) — sans code ni données confidentielles.
+Dans le cadre de mon travail, j'ai participé à l'évolution d'une plateforme qui aide à gérer des véhicules, des dispositifs GPS et les opérations de plusieurs partenaires.
 
-### Intégrations et applications métier
+Ce projet m'a permis d'aborder des questions très concrètes : les droits d'accès, l'organisation des données, les échanges avec des services externes et les besoins qui changent au fil de l'utilisation.
 
-Expériences et travaux autour des API de paiement, des webhooks, du suivi d'opérations et des applications web. Les dépôts et extraits de code professionnels ne sont partageables qu'avec les autorisations nécessaires.
+FLEETRA est un produit professionnel développé en équipe. Je n'en publie pas le code privé ; l'étude de cas présente uniquement les aspects que je peux partager.
 
-## Consultation du portfolio
+## Et la suite ?
 
-Le site actuel est composé de fichiers HTML, CSS, JavaScript et médias statiques. La présentation publique du site et les preuves associées aux réalisations doivent être vérifiées avant leur utilisation pour une candidature.
+Je continue à apprendre, à revoir mes choix techniques et à améliorer mes projets. J'aimerais notamment travailler davantage sur des logiciels qui remplacent des processus manuels compliqués par des outils simples et fiables.
 
-## Confidentialité et fiabilité
-
-- Les développements professionnels peuvent être décrits, mais leur code, les données de clients et les captures internes ne sont pas librement redistribuables.
-- Une description d'architecture ne vaut pas certification de sécurité ou de mise en production.
-- Les contributions à des projets collectifs ne doivent pas être assimilées à la réalisation individuelle de la totalité du produit.
+Tu peux aussi retrouver **[mon profil GitHub](https://github.com/Blondy99-Ing)** et explorer les dépôts que j'ai rendus publics.
