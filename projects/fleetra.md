@@ -1,25 +1,47 @@
-# FLEETRA — expérience professionnelle en gestion de flotte
+# FLEETRA — Ce que j'ai développé chez Proxym
 
-**Nature :** contribution à un produit professionnel appartenant à une organisation.  
-**Technologies observées dans le projet :** NestJS, TypeScript, PostgreSQL, Prisma, Redis, Keycloak ; applications web et mobile.
+Chez Proxym, j'ai travaillé sur **FLEETRA**, une plateforme de gestion de flotte et de suivi GPS. C'est un projet qui m'a permis de prendre en charge des ensembles fonctionnels complets, et pas seulement d'intervenir sur quelques écrans ou API.
 
-## Problématique
-Les opérations de flotte nécessitent de relier des véhicules, des dispositifs GPS, des utilisateurs, des organisations, des contrats et des flux de paiement, avec des droits d'accès adaptés à chaque partenaire.
+## Mon périmètre de développement
 
-## Architecture et domaines fonctionnels
-Le système comporte une API et plusieurs interfaces spécialisées (administration, portail partenaire, portail particulier et mobile), ainsi que des modules de suivi GPS, de gestion des véhicules, de groupes, d'alertes, de géorepérage, de recouvrement et d'intégration de paiements.
+J'ai développé **entièrement la gestion des partenaires, du frontend au backend**. J'ai aussi réalisé **les fonctionnalités backend destinées à l'application mobile et aux utilisateurs particuliers**.
 
-Des composants distincts gèrent l'identité, les permissions, le contexte des partenaires, les échanges avec les dispositifs GPS et les commandes moteur.
+### La gestion des partenaires — frontend et backend
 
-## Compétences illustrées
-- Participation au développement et à l'évolution de fonctionnalités métier complexes.
-- Compréhension de la conception d'une plateforme multi-tenant.
-- Intégration d'API et de services externes.
-- Traitement d'opérations sensibles nécessitant des contrôles, une journalisation et des vérifications.
+Il fallait pouvoir accueillir plusieurs organisations sur une même plateforme, tout en leur donnant des espaces et des droits adaptés.
 
-Cette présentation décrit l'environnement technique du produit, **sans prétendre que l'ensemble de son architecture a été développé individuellement**. Les contributions précises peuvent être expliquées dans le cadre d'un entretien, dans la limite des informations autorisées.
+J'ai travaillé sur les fonctionnalités de création et de configuration des partenaires, la gestion de leurs espaces et la liaison entre les interfaces et les services métier.
 
-## Confidentialité
-**Code source privé et propriété de l'organisation.** Cette fiche n'inclut ni extrait de code, ni données de clients, ni identifiants, ni captures d'écran internes, ni détails de déploiement.
+Côté backend, ce périmètre comprend notamment :
+- la gestion des partenaires et de leurs paramètres ;
+- la mise en place de leurs espaces, domaines et bases de données dédiées ;
+- la gestion des comptes, des utilisateurs et des autorisations ;
+- les services liés au portail partenaire et à la personnalisation de son espace.
 
-Cette étude de cas n'est pas une certification de sécurité ou de disponibilité en production.
+Côté frontend, j'ai développé la partie correspondante de **gestion des partenaires**. Cette expérience m'a amené à réfléchir à la cohérence des parcours entre les écrans, les API et les données.
+
+### Le backend du mobile et des particuliers
+
+J'ai également réalisé l'ensemble des **fonctionnalités backend prévues pour le mobile et pour les utilisateurs particuliers**.
+
+Ce travail implique notamment de structurer les services et les accès selon le type d'utilisateur, de fournir les données nécessaires aux interfaces et de composer avec les briques métier de la plateforme : comptes, véhicules, localisation, trajets et services associés.
+
+Je distingue bien ce périmètre du développement de l'application Flutter elle-même : **ma responsabilité indiquée ici porte sur le backend mobile**, et non sur l'ensemble de l'interface mobile.
+
+## Les principaux sujets techniques
+
+Le code du projet comprend des modules de gestion des partenaires, de provisionnement, de gestion des utilisateurs, de permissions, d'isolation multi-tenant et des services dédiés aux particuliers. Le backend est développé notamment avec **NestJS, TypeScript, PostgreSQL, Prisma, Redis et Keycloak**.
+
+L'un des défis était d'organiser des fonctionnalités destinées à plusieurs types d'utilisateurs, sans confondre les données ou les droits des partenaires et des particuliers.
+
+## Ce que j'en retiens
+
+FLEETRA m'a permis de travailler sur des développements de bout en bout : comprendre les besoins, concevoir les services, développer les interfaces de gestion et assurer le lien entre les différentes parties de la plateforme.
+
+C'est ce type de travail que j'aime : construire des fonctionnalités qui s'intègrent dans un produit plus large et qui répondent à des usages concrets.
+
+## À propos du code source
+
+FLEETRA reste un **produit professionnel développé au sein d'une équipe** et appartenant à l'entreprise. Je présente ici **mon périmètre personnel de développement**, sans m'attribuer le travail des autres membres de l'équipe.
+
+Le dépôt est privé. Cette présentation ne contient ni code propriétaire, ni données de clients, ni informations de déploiement confidentielles.
