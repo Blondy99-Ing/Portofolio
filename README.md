@@ -8,13 +8,13 @@ Je travaille sur des applications web, des API et des solutions métier, princip
 
 ## Les projets que j'ai choisi de présenter
 
-### [EduPlan — Planifier les cours autrement](projects/eduplan.md)
+### [EduPlan — Vers une gestion complète des établissements](projects/eduplan.md)
 
-Préparer les emplois du temps d'un établissement implique beaucoup de contraintes : enseignants disponibles, salles, groupes, horaires et heures de cours à répartir.
+J'ai commencé EduPlan en m'intéressant à un problème que connaissent beaucoup d'établissements : organiser les cours sans multiplier les tableaux Excel et les corrections manuelles.
 
-Avec EduPlan, je cherche à rendre cette organisation plus simple. Je développe une plateforme permettant de configurer les établissements, de préparer les plannings et de générer des propositions automatiquement avec un solveur de contraintes. Le projet utilise notamment Django, Next.js, PostgreSQL et OR-Tools.
+Mais je ne veux pas m'arrêter aux emplois du temps. Je souhaite progressivement réunir dans une même plateforme la gestion des enseignants et des élèves ou étudiants, le suivi des présences, la vérification des cours réellement assurés et, à terme, la paie et les finances.
 
-Il est encore en cours de développement. Certains écrans et certaines intégrations restent à finaliser. J'explique dans l'étude de cas ce qui fonctionne déjà et ce qui reste à construire.
+**L'Institut Universitaire Marie-Albert est prévu comme premier établissement pilote** : l'idée est de tester la plateforme en conditions réelles, de recueillir les retours du personnel et de consolider les fonctionnalités. La première phase porte sur la planification académique, développée avec Django, Next.js, PostgreSQL et OR-Tools. Les autres modules ne sont pas encore présentés comme livrés.
 
 ### [FLEETRA — Mon expérience sur une plateforme de gestion de flotte](projects/fleetra.md)
 
