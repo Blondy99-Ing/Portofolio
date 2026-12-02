@@ -12,11 +12,14 @@ Développement backend et full-stack, conception d'API REST, applications métie
 
 Projet de développement comprenant une API Django, un solveur de planification sous contraintes OR-Tools CP-SAT, des composants PostgreSQL multi-tenant et une interface Next.js. **Le projet reste en développement ; le code est réparti sur plusieurs branches.**
 
-- [Dépôt EduPlan et état réel des composants](https://github.com/Blondy99-Ing/Marie-Abertt)
+- [Étude de cas publique EduPlan](projects/eduplan.md) — accessible sans compte invité
+- Le [dépôt source EduPlan](https://github.com/Blondy99-Ing/Marie-Abertt) est **privé** : il n'est consultable que par les personnes autorisées.
 
 ### FLEETRA — plateforme de gestion de flotte
 
 Expérience professionnelle sur une plateforme de suivi GPS, gestion de flotte, autorisations et intégrations métier. **Le dépôt source appartient à une organisation professionnelle et n'est pas présenté comme un projet open source personnel.** Les contributions individuelles et toute démonstration doivent respecter les droits de l'organisation.
+
+- [Étude de cas publique FLEETRA](projects/fleetra.md) — sans code ni données confidentielles.
 
 ### Intégrations et applications métier
 
