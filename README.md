@@ -18,9 +18,9 @@ Il est encore en cours de développement. Certains écrans et certaines intégra
 
 ### [FLEETRA — Mon expérience sur une plateforme de gestion de flotte](projects/fleetra.md)
 
-Dans le cadre de mon travail, j'ai participé à l'évolution d'une plateforme qui aide à gérer des véhicules, des dispositifs GPS et les opérations de plusieurs partenaires.
+Chez Proxym, j'ai développé entièrement la **gestion des partenaires**, aussi bien les écrans que les services backend. J'ai notamment travaillé sur la création et la configuration des espaces partenaires, leur organisation et la gestion des utilisateurs et des autorisations.
 
-Ce projet m'a permis d'aborder des questions très concrètes : les droits d'accès, l'organisation des données, les échanges avec des services externes et les besoins qui changent au fil de l'utilisation.
+J'ai également pris en charge les **fonctionnalités backend destinées au mobile et aux particuliers**. Cela m'a permis de travailler sur des parcours complets et sur des données partagées entre différentes parties d'une plateforme de gestion de flotte.
 
 FLEETRA est un produit professionnel développé en équipe. Je n'en publie pas le code privé ; l'étude de cas présente uniquement les aspects que je peux partager.
 
