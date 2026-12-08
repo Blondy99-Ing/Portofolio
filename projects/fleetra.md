@@ -1,47 +1,79 @@
-# FLEETRA — Ce que j'ai développé chez Proxym
+# FLEETRA — Étude de cas | Fleet management SaaS
 
-Chez Proxym, j'ai travaillé sur **FLEETRA**, une plateforme de gestion de flotte et de suivi GPS. C'est un projet qui m'a permis de prendre en charge des ensembles fonctionnels complets, et pas seulement d'intervenir sur quelques écrans ou API.
+**Patrick Blondy BIKA SAM — Ingénieur logiciel, responsable du développement chez Proxym**
 
-## Mon périmètre de développement
+> Plateforme professionnelle de gestion de flotte GPS, de leasing et de supervision opérationnelle. Produit développé en équipe ; code propriétaire.
 
-J'ai développé **entièrement la gestion des partenaires, du frontend au backend**. J'ai aussi réalisé **les fonctionnalités backend destinées à l'application mobile et aux utilisateurs particuliers**.
+## 1. Enjeu métier
 
-### La gestion des partenaires — frontend et backend
+Permettre à plusieurs entreprises de superviser leurs véhicules, leurs utilisateurs et leurs opérations depuis une plateforme commune, tout en séparant leurs données et leurs droits d'accès. Relier le suivi GPS aux processus de leasing et de recouvrement afin de réduire les interventions manuelles.
 
-Il fallait pouvoir accueillir plusieurs organisations sur une même plateforme, tout en leur donnant des espaces et des droits adaptés.
+## 2. Mon rôle
 
-J'ai travaillé sur les fonctionnalités de création et de configuration des partenaires, la gestion de leurs espaces et la liaison entre les interfaces et les services métier.
+- Architecture, conception, coordination technique et développement des composants de la plateforme.
+- Développement de bout en bout de la gestion des partenaires : interfaces, API, configuration des espaces, provisionnement et autorisations.
+- Développement des fonctionnalités backend destinées au mobile et aux particuliers.
+- Conception et implémentation de l'intégration avec le service externe de recouvrement.
+- Participation au suivi opérationnel, à la migration et à la résolution des incidents.
 
-Côté backend, ce périmètre comprend notamment :
-- la gestion des partenaires et de leurs paramètres ;
-- la mise en place de leurs espaces, domaines et bases de données dédiées ;
-- la gestion des comptes, des utilisateurs et des autorisations ;
-- les services liés au portail partenaire et à la personnalisation de son espace.
+Le service Django de recouvrement est développé par une autre équipe. Mon périmètre mobile concerne le backend, et non la totalité de l'application Flutter.
 
-Côté frontend, j'ai développé la partie correspondante de **gestion des partenaires**. Cette expérience m'a amené à réfléchir à la cohérence des parcours entre les écrans, les API et les données.
+## 3. Architecture fonctionnelle
 
-### Le backend du mobile et des particuliers
+Le schéma suivant est une représentation conceptuelle simplifiée, non un plan de déploiement.
 
-J'ai également réalisé l'ensemble des **fonctionnalités backend prévues pour le mobile et pour les utilisateurs particuliers**.
+```mermaid
+flowchart TD
+    A[Traceurs GPS] --> B[Collecte GPS]
+    B --> C[Services backend NestJS]
+    D[Authentification Keycloak] --> C
+    C --> E[Registre des partenaires]
+    C --> F[PostgreSQL - données isolées par partenaire]
+    C <--> G[Redis - traitements asynchrones]
+    C <--> H[Service externe de recouvrement et paiement]
+    C --> I[Diffusion temps réel]
+    I --> J[Portails web et application mobile]
+```
 
-Ce travail implique notamment de structurer les services et les accès selon le type d'utilisateur, de fournir les données nécessaires aux interfaces et de composer avec les briques métier de la plateforme : comptes, véhicules, localisation, trajets et services associés.
+| Composant | Technologies |
+|---|---|
+| API métier | NestJS, TypeScript, Prisma |
+| Interfaces web | Next.js, React |
+| Application mobile (équipe) | Flutter |
+| Persistance | PostgreSQL |
+| Traitements asynchrones | Redis, Bull |
+| Temps réel | Socket.IO |
+| Identité et autorisations | Keycloak, OIDC, JWT, RBAC |
 
-Je distingue bien ce périmètre du développement de l'application Flutter elle-même : **ma responsabilité indiquée ici porte sur le backend mobile**, et non sur l'ensemble de l'interface mobile.
+## 4. Défis techniques et réponses
 
-## Les principaux sujets techniques
+| Défi | Approche |
+|---|---|
+| Séparer les organisations | Contexte tenant, bases dédiées selon le mode d'hébergement, contrôle des accès et refus d'accès en cas d'échec de résolution du tenant. |
+| Accueillir de nouveaux partenaires | Provisionnement des espaces, configuration et gestion des utilisateurs et permissions. |
+| Exploiter les positions GPS | Collecte, persistance et diffusion des événements vers les interfaces de supervision. |
+| Relier leasing et recouvrement | Intégration API avec le service externe ; prise en compte des règles métier et des échéances. |
+| Automatiser les opérations | Mécanismes de coupure moteur en cas d'impayé dans l'écosystème FLEETRA, avec vérification des conditions métier et traçabilité. |
+| Intégrer les paiements | Interopérabilité avec les services externes de paiement et de recouvrement, notamment Mobile Money. |
 
-Le code du projet comprend des modules de gestion des partenaires, de provisionnement, de gestion des utilisateurs, de permissions, d'isolation multi-tenant et des services dédiés aux particuliers. Le backend est développé notamment avec **NestJS, TypeScript, PostgreSQL, Prisma, Redis et Keycloak**.
+## 5. Résultats et maturité
 
-L'un des défis était d'organiser des fonctionnalités destinées à plusieurs types d'utilisateurs, sans confondre les données ou les droits des partenaires et des particuliers.
+La plateforme est utilisée dans un contexte opérationnel réel. Les enjeux de migration, de disponibilité des équipements GPS et de maintenance évolutive font partie de l'expérience acquise.
 
-## Ce que j'en retiens
+Les chiffres commerciaux et opérationnels détaillés ne sont pas publiés ici sans validation de l'entreprise. Les fonctionnalités et modes d'hébergement documentés ne sont pas tous nécessairement déployés.
 
-FLEETRA m'a permis de travailler sur des développements de bout en bout : comprendre les besoins, concevoir les services, développer les interfaces de gestion et assurer le lien entre les différentes parties de la plateforme.
+## 6. Réalisations complémentaires — première génération
 
-C'est ce type de travail que j'aime : construire des fonctionnalités qui s'intègrent dans un produit plus large et qui répondent à des usages concrets.
+- [PartenaireTrackingWeb](https://github.com/Blondy99-Ing/PartenaireTrackingWeb) : portail partenaires, leasing et règles métier.
+- [ProxymTrackingWeb](https://github.com/Blondy99-Ing/ProxymTrackingWeb) : back-office de supervision.
+- [WebhookTempsReelTracking](https://github.com/Blondy99-Ing/WebhookTempsReelTracking) : transmission des événements GPS, traitement incrémental et reprise sur erreur.
 
-## À propos du code source
+## 7. Compétences démontrées
 
-FLEETRA reste un **produit professionnel développé au sein d'une équipe** et appartenant à l'entreprise. Je présente ici **mon périmètre personnel de développement**, sans m'attribuer le travail des autres membres de l'équipe.
+Conception SaaS multi-tenant, développement full stack, modélisation de données, intégration de services, sécurité applicative, systèmes temps réel et coordination technique.
 
-Le dépôt est privé. Cette présentation ne contient ni code propriétaire, ni données de clients, ni informations de déploiement confidentielles.
+## Confidentialité et attribution
+
+Cette étude de cas présente mon périmètre professionnel sans revendiquer le travail des autres membres de l'équipe. Elle ne publie aucun code privé, identifiant, donnée client ou détail sensible de déploiement. Les liens vers les dépôts publics restent soumis aux autorisations de l'entreprise.
+
+[Retour au portfolio](../README.md) · [Profil GitHub](https://github.com/Blondy99-Ing)
