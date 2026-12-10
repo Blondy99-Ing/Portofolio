@@ -8,7 +8,9 @@ Douala, Cameroun · [Profil GitHub](https://github.com/Blondy99-Ing)
 
 Plateforme professionnelle de gestion de flotte GPS et de leasing développée en équipe chez Proxym.
 
-Responsable du développement : architecture, coordination technique, gestion des partenaires de bout en bout, backend mobile et particuliers, intégration du recouvrement externe.
+J'assure la responsabilité du développement : architecture multi-tenant, coordination technique, gestion des partenaires de bout en bout, backend mobile et particuliers, intégration du recouvrement externe.
+
+**Réalisations en production :** provisionnement d'un environnement partenaire en une à deux minutes, traitement des flux GPS avec contrôle de qualité, moteur d'alertes configurable, automatisation des règles de leasing et traçabilité des opérations. J'assure également la maintenance multi-bases et la sécurisation des déploiements.
 
 **NestJS · Next.js · PostgreSQL · Redis · Keycloak · Socket.IO**
 
