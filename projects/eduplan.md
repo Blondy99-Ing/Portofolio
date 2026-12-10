@@ -4,7 +4,7 @@ J'ai commencé à travailler sur **EduPlan** après m'être intéressé à la fa
 
 Au départ, je voulais résoudre ce problème de planification. En réfléchissant aux autres tâches qui l'entourent, j'ai progressivement élargi l'idée : **construire une plateforme de gestion académique et administrative**, capable de relier les opérations plutôt que de les traiter séparément.
 
-## Ce que je veux construire
+## Périmètre fonctionnel
 
 Le point de départ est la gestion des emplois du temps. À terme, je souhaite que les établissements puissent aussi utiliser EduPlan pour :
 
@@ -24,9 +24,7 @@ J'envisage **l'Institut Universitaire Marie-Albert (IUMA)** comme premier établ
 
 L'établissement fait partie du [Groupe Marie-Albert](https://groupemariealbert.com/), qui présente sur son site différentes structures scolaires et l'Institut Universitaire Marie-Albert. Cette diversité renforce mon intérêt pour une solution configurable, plutôt qu'une application limitée à un seul organigramme.
 
-Il s'agit d'une **phase pilote prévue**, et non d'un déploiement déjà terminé, d'une utilisation en production vérifiée ou d'une validation officielle de l'ensemble des modules.
-
-## Où en est le développement ?
+## Développement en cours
 
 Aujourd'hui, le travail technique le plus avancé concerne **la planification académique** :
 
@@ -37,13 +35,9 @@ Aujourd'hui, le travail technique le plus avancé concerne **la planification ac
 - frontend **Next.js**, avec une partie des parcours connectés et d'autres encore simulés ;
 - tests backend sur l'isolation, les règles de planification et le provisionnement.
 
-Le code est réparti sur plusieurs branches du dépôt privé ; les interfaces et les services ne constituent pas encore un produit entièrement intégré. Le README du backend décrit également des limites sur les recalculs, les notifications et le suivi d'exécution.
+## Architecture et technologies
 
-**La gestion complète des présences, des étudiants, de la paie et des finances représente la suite du projet ; je ne la présente pas comme déjà livrée.**
-
-## Ce que ce projet m'apprend
-
-EduPlan me pousse à penser au-delà des écrans. Je dois comprendre les règles des établissements, structurer les données, gérer les droits, concevoir des processus de validation et faire en sorte que plusieurs modules puissent partager des informations fiables.
+L'architecture repose sur une modélisation commune des ressources, des droits d'accès et des circuits de validation.
 
 Je travaille principalement avec **Python, Django REST Framework, PostgreSQL, Redis, Celery, OR-Tools, TypeScript et Next.js**.
 
