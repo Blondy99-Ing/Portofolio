@@ -23,13 +23,11 @@ J'ai conçu une architecture SaaS avec isolation des données par partenaire et 
 - Mise à disposition d'un environnement en **une à deux minutes** dans les conditions habituelles observées.
 - Automatisation des migrations multi-bases avec reprise au dernier partenaire traité après relance du script.
 
-La cohérence des versions de schéma à mesure que le nombre de partenaires augmente constitue un enjeu de maintenance que j'anticipe. Certaines erreurs de déploiement des conteneurs nécessitent encore une intervention manuelle. Le provisionnement actuellement exploité repose sur un VPS ; les autres modes d'hébergement restent des perspectives d'évolution.
-
 ## 4. Traitement des données GPS et supervision temps réel
 
 J'ai mis en place une chaîne de traitement séparant les données brutes des positions exploitables. Les données reçues sont conservées, puis soumises à des contrôles de cohérence géographique avant leur restitution. Cette approche limite les effets des sauts de position sur la supervision tout en préservant les données sources.
 
-La collecte périodique et la diffusion via WebSocket permettent d'actualiser les interfaces de suivi. Les équipements transmettent régulièrement leurs positions ; le volume journalier exact et la capacité maximale n'ont pas été mesurés ici.
+La collecte périodique et la diffusion via WebSocket permettent d'actualiser les interfaces de suivi. Les équipements transmettent régulièrement leurs positions.
 
 J'ai également développé un moteur d'alertes distinct de la collecte, organisé en modules métier :
 
@@ -59,8 +57,6 @@ Je prends en charge les scripts de déploiement, les contrôles préalables des 
 - Exécution supervisée des migrations sensibles avant le déploiement applicatif.
 - Pipeline GitHub Actions et PM2 en cours de mise en place.
 
-Les restaurations périodiques des sauvegardes quotidiennes et le monitoring continu restent des axes d'amélioration. Je ne présente pas ces mécanismes comme déjà validés.
-
 ## 7. Résultats et compétences démontrées
 
 FLEETRA est utilisé en conditions opérationnelles réelles par plusieurs organisations. Le provisionnement rapide, la supervision continue des flottes et l'automatisation des règles métier illustrent les résultats concrets de mon travail.
@@ -80,7 +76,5 @@ FLEETRA est utilisé en conditions opérationnelles réelles par plusieurs organ
 - [Portail partenaires](https://github.com/Blondy99-Ing/PartenaireTrackingWeb)
 - [Backoffice interne](https://github.com/Blondy99-Ing/ProxymTrackingWeb)
 - [Synchronisation GPS](https://github.com/Blondy99-Ing/WebhookTempsReelTracking)
-
-Cette étude de cas présente mes contributions à un produit professionnel développé en équipe. Elle ne divulgue ni code propriétaire, ni données clients, ni paramètres de sécurité ou détails sensibles de déploiement.
 
 [Retour au portfolio](../README.md) · [Profil GitHub](https://github.com/Blondy99-Ing)
