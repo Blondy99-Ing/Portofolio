@@ -35,4 +35,4 @@ SaaS universitaire en développement. La première phase porte sur la planificat
 
 ## Confidentialité
 
-Les études de cas décrivent mes contributions sans publier de code privé, de données clients ni de détails sensibles. Les réalisations professionnelles sont des travaux d'équipe et restent soumises aux autorisations de l'entreprise.
+Les projets professionnels présentés ici sont développés chez Proxym.
